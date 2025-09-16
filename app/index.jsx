@@ -5,10 +5,10 @@ const Home = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>
-        M Y  G O A L  T R A C K E R
+      T E C H  B A L A N C E
       </Text>
       <Link style={styles.link} href="/goals">
-        View Your Goals
+        View Your Goal
       </Link>
       <Link style={styles.link} href="/goals/create">
         Add a New Goal
